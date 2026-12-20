@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unity Logic research passports v1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "studies"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "studies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title_ru",
+          "summary_ru",
+          "direction_ru",
+          "version",
+          "scope",
+          "source",
+          "source_git_blob",
+          "report_git_blobs",
+          "folder",
+          "materials"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^UE-(ORG-)?[0-9]{3}[ABV]?$"
+          },
+          "title_ru": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary_ru": {
+            "type": "string",
+            "minLength": 1
+          },
+          "direction_ru": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "enum": [
+              "main",
+              "supplement",
+              "organization"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]+(/[A-Za-z0-9._-]+)*$"
+          },
+          "source_git_blob": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "report_git_blobs": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            }
+          },
+          "folder": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]+(/[A-Za-z0-9._-]+)*$"
+          },
+          "materials": {
+            "type": "object",
+            "required": [
+              "analysis",
+              "report",
+              "methods",
+              "evidence",
+              "code",
+              "inputs",
+              "results",
+              "revisions",
+              "reproduction"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "analysis": {
+                "$ref": "#/$defs/material"
+              },
+              "report": {
+                "$ref": "#/$defs/material"
+              },
+              "methods": {
+                "$ref": "#/$defs/material"
+              },
+              "evidence": {
+                "$ref": "#/$defs/material"
+              },
+              "code": {
+                "$ref": "#/$defs/material"
+              },
+              "inputs": {
+                "$ref": "#/$defs/material"
+              },
+              "results": {
+                "$ref": "#/$defs/material"
+              },
+              "revisions": {
+                "$ref": "#/$defs/material"
+              },
+              "reproduction": {
+                "$ref": "#/$defs/material"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "material": {
+      "type": "object",
+      "required": [
+        "status",
+        "paths",
+        "note_ru"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "present",
+            "in_report",
+            "shared",
+            "partial",
+            "not_located",
+            "not_applicable",
+            "role_unconfirmed"
+          ]
+        },
+        "paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]+(/[A-Za-z0-9._-]+)*$"
+          },
+          "uniqueItems": true
+        },
+        "note_ru": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
