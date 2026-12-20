@@ -1,0 +1,10 @@
+independent 0.2 0.058 0.036
+largest_region_captured 0.2 34.464 3.13
+concentrated_8 0.2 100.0 23.2
+spread_8 0.2 100.0 100.0
+independent 0.8 92.744 83.483
+largest_region_captured 0.8 99.84 88.474
+concentrated_8 0.8 100.0 92.8
+spread_8 0.8 100.0 100.0
+coalition (0, 1, 2, 3, 4, 5, 6, 7) (True, False, 8, 2)
+coalition (0, 1, 2, 3, 6, 7, 9, 10) (True, True, 8, 3)
