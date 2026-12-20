@@ -1,0 +1,222 @@
+{
+  "parameters": {
+    "dependence": 0.45,
+    "handoff": 0.55,
+    "peer_transfer": 0.65,
+    "learning": 0.25,
+    "drift": 0.055,
+    "continuous_review": 0.1,
+    "renewal_review": 0.55,
+    "external_correction": 0.035,
+    "shock_start": 0.08,
+    "shock_end": 0.5,
+    "entrant_base": 0.04,
+    "entrant_pressure": 0.17,
+    "error_base": 0.03,
+    "error_pressure": 0.12,
+    "error_capture": 0.12
+  },
+  "policies": [
+    {
+      "name": "no_rotation",
+      "terms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "mode": "none"
+    },
+    {
+      "name": "sync_2",
+      "terms": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mode": "sync"
+    },
+    {
+      "name": "stagger_2",
+      "terms": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "mode": "stagger"
+    },
+    {
+      "name": "sync_3",
+      "terms": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "mode": "sync"
+    },
+    {
+      "name": "stagger_3",
+      "terms": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "mode": "stagger"
+    },
+    {
+      "name": "sync_4",
+      "terms": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "mode": "sync"
+    },
+    {
+      "name": "stagger_4",
+      "terms": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "mode": "stagger"
+    },
+    {
+      "name": "sync_5",
+      "terms": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "mode": "sync"
+    },
+    {
+      "name": "stagger_5",
+      "terms": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "mode": "stagger"
+    },
+    {
+      "name": "sync_6",
+      "terms": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "mode": "sync"
+    },
+    {
+      "name": "stagger_6",
+      "terms": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "mode": "stagger"
+    },
+    {
+      "name": "sync_8",
+      "terms": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mode": "sync"
+    },
+    {
+      "name": "stagger_8",
+      "terms": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mode": "stagger"
+    },
+    {
+      "name": "offset_4",
+      "terms": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "mode": "offset"
+    },
+    {
+      "name": "mixed_sync",
+      "terms": [
+        2,
+        3,
+        6,
+        5,
+        4
+      ],
+      "mode": "sync"
+    },
+    {
+      "name": "mixed_offset",
+      "terms": [
+        2,
+        3,
+        6,
+        5,
+        4
+      ],
+      "mode": "offset"
+    },
+    {
+      "name": "mixed_stagger",
+      "terms": [
+        2,
+        3,
+        6,
+        5,
+        4
+      ],
+      "mode": "stagger"
+    }
+  ],
+  "baseline_n": 768,
+  "years": 180,
+  "burn": 60,
+  "sensitivity_n": 96,
+  "sensitivity_scenarios": 54,
+  "stress_n": 256,
+  "assignment_n": 192,
+  "assignment_scenarios": 120,
+  "seeds": [
+    20261216,
+    20261217,
+    20261218,
+    20261219
+  ]
+}

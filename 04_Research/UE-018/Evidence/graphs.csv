@@ -1,0 +1,8 @@
+n,labelled,classes,transitive,transitive_classes,transitive_with_edge,connected,any_pair,all_pairs
+0,1,1,0,0,0,0,0,0
+1,1,1,1,1,0,1,0,0
+2,2,2,2,2,1,1,0,0
+3,8,4,2,2,1,4,6,0
+4,64,11,8,4,7,38,62,12
+5,1024,34,14,3,13,728,1022,312
+6,32768,156,172,8,171,26704,32766,13824

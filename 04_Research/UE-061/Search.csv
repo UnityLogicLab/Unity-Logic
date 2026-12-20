@@ -1,0 +1,9 @@
+Код;Тема поиска и отбора;Источник;Границы использования
+1;Bekenstein Hawking entropy temperature;https://www.scholarpedia.org/article/Bekenstein-Hawking_entropy;энциклопедическая статья формула 1
+2;Hawking 1976;https://doi.org/10.1103/PhysRevD.14.2460;историческая позиция из FRv2.2 SRC-0465
+3;Page average entropy;https://arxiv.org/abs/gr-qc/9305007;аннотация с формулой
+4;Sen proof Page conjecture;https://arxiv.org/pdf/hep-th/9601132;с. 1 доказательство формулы
+5;Almheiri semiclassical geometry;https://arxiv.org/abs/1908.10996;аннотация конкретной модели
+6;entropy Hawking radiation;https://arxiv.org/pdf/2006.06872;обзор в том числе с. 18 PDF разделение внутреннего и внешнего
+7;Hayden Preskill retrieval;https://arxiv.org/abs/0708.4025;аннотация условия доступа
+8;GHZ reduced density matrices Walck;https://arxiv.org/abs/0707.4428;аннотация свойство семейства

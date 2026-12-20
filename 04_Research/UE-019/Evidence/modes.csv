@@ -1,0 +1,5 @@
+n,families,nonempty_P,full_P,full_mode,pair_cover,pair_no_full_mode,full_P_no_full_mode,merge_full_P
+1,3,2,2,2,2,0,0,2
+2,15,14,10,8,8,0,2,8
+3,255,254,218,128,144,16,90,90
+4,65535,65534,64594,32768,50208,17440,31826,4542

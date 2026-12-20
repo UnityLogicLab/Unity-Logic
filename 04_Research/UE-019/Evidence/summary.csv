@@ -1,0 +1,7 @@
+n,classes,connected,transitive,connected_transitive,connected_nontransitive,labelled
+1,1,1,1,1,0,1
+2,2,1,2,1,0,2
+3,4,2,2,1,1,8
+4,11,6,4,2,4,64
+5,34,21,3,2,19,1024
+6,156,112,8,5,107,32768

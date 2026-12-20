@@ -1,0 +1,5 @@
+n,nonempty,no_self_anywhere,no_self_at_0,diagonal_only_nonempty
+1,1,0,0,1
+2,15,3,7,3
+3,511,63,255,7
+4,65535,4095,32767,15

@@ -1,0 +1,5 @@
+partitions 278 checks 14946 invariant 3008
+1 2 1 1 0
+2 12 3 3 2
+3 56 7 7 12
+4 240 15 15 50

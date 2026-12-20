@@ -1,0 +1,3 @@
+4 identified by 1 and by 2, cost, fixed with early stopping 38 38 38 38
+5 identified by 1 and by 2, cost, fixed with early stopping 662 728 794 794
+6 identified by 1 and by 2, cost, fixed with early stopping 23992 26692 29428 29968

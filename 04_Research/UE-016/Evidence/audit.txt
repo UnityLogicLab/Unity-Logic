@@ -1,0 +1,1 @@
+exception: ((Fraction(4, 7), Fraction(2, 7), Fraction(1, 7)), (Fraction(3, 7), Fraction(5, 7), Fraction(6, 7)), (1, 0, 1, 1, 0, 1), Fraction(139, 343)) ((Fraction(4, 7), Fraction(2, 7), Fraction(1, 7)), (Fraction(3, 7), Fraction(5, 7), Fraction(6, 7)), (1, 0, 1, 1, 0, 1), Fraction(163, 343))

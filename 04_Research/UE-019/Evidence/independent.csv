@@ -1,0 +1,5 @@
+n,free_pairs,A_subset_P,universal_P_empty_A,violations
+1,4,3,1,1
+2,16,9,1,7
+3,64,27,1,37
+4,256,81,1,175

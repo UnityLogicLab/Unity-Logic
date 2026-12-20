@@ -1,0 +1,5 @@
+2 labelled structures 2 OK
+3 labelled structures 16 OK
+4 labelled structures 304 OK
+5 labelled structures 11648 OK
+summary and square OK

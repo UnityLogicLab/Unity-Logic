@@ -1,0 +1,3 @@
+mask,parts,views,connected_views,binary_empty,mixed_fewer,faithful,connected_fibres,first_false_unity
+0,2,1,0,1,0,1,1,
+1,1,1,1,0,0,1,1,

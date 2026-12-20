@@ -1,0 +1,1 @@
+UE-057 v0.1. Python 3.10+. Из этой папки выполнить python3 run.py и затем python3 verify.py. Перезаписываются Results.csv и Heat.csv. Значения в кг и Дж. В Results.csv сохранять message как текст с ведущими нулями.

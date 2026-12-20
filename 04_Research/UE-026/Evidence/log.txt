@@ -1,0 +1,3 @@
+2 {'active': 7, 'all_tests': 7, 'whole': 6, 'robust': 6, 'all_vulnerable': 0, 'tests_whole': 6, 'hidden_whole': 0}
+3 {'active': 193, 'all_tests': 2601, 'whole': 174, 'robust': 44, 'all_vulnerable': 58, 'tests_whole': 2286, 'hidden_whole': 816}
+4 {'active': 63775, 'all_tests': 18537001, 'whole': 62934, 'robust': 248, 'all_vulnerable': 52926, 'tests_whole': 18289626, 'hidden_whole': 12908736}

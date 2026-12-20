@@ -1,0 +1,10 @@
+1 direct checks OK. Fully symmetric families, with a proper nonempty mode, and of those without full mode: [3, 0, 0]
+2 direct checks OK. Fully symmetric families, with a proper nonempty mode, and of those without full mode: [7, 4, 2]
+3 direct checks OK. Fully symmetric families, with a proper nonempty mode, and of those without full mode: [15, 12, 6]
+4 direct checks OK. Fully symmetric families, with a proper nonempty mode, and of those without full mode: [31, 28, 14]
+n= 1 graph checks OK
+n= 2 graph checks OK
+n= 3 graph checks OK
+n= 4 graph checks OK
+n= 5 graph checks OK
+n= 6 graph checks OK

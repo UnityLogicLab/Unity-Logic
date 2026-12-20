@@ -1,0 +1,26 @@
+1 known {'exact': 0, 'type': 0, 'best': 5}
+1 common {'exact': 0, 'type': 0, 'best': 1}
+1 parity {'exact': 0, 'type': 0, 'best': 2}
+2 known {'exact': 0, 'type': 0, 'best': 19}
+2 common {'exact': 0, 'type': 0, 'best': 5}
+2 parity {'exact': 0, 'type': 0, 'best': 4}
+3 known {'exact': 0, 'type': 0, 'best': 40}
+3 common {'exact': 0, 'type': 0, 'best': 19}
+3 parity {'exact': 0, 'type': 0, 'best': 8}
+4 known {'exact': 0, 'type': 5, 'best': 54}
+4 common {'exact': 0, 'type': 0, 'best': 40}
+4 parity {'exact': 0, 'type': 0, 'best': 8}
+5 known {'exact': 0, 'type': 9, 'best': 60}
+5 common {'exact': 0, 'type': 0, 'best': 54}
+5 parity {'exact': 0, 'type': 0, 'best': 8}
+6 known {'exact': 7, 'type': 7, 'best': 64}
+6 common {'exact': 0, 'type': 0, 'best': 60}
+6 parity {'exact': 0, 'type': 0, 'best': 8}
+7 known {'exact': 1, 'type': 1, 'best': 64}
+7 common {'exact': 1, 'type': 1, 'best': 64}
+7 parity {'exact': 0, 'type': 0, 'best': 8}
+types 11
+known [(2, 132), (4, 532), (5, 675), (6, 410), (7, 267)]
+common [(1, 44), (2, 132), (3, 532), (4, 1188), (5, 120)]
+parity [(0, 224), (4, 1792)]
+panels of six common [(60, 2, 0), (60, 2, 0), (60, 2, 0), (56, 2, 0), (56, 2, 0), (56, 2, 0), (56, 2, 0)]

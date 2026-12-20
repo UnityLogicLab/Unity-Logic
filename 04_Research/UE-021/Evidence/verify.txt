@@ -1,0 +1,11 @@
+unrestricted 2 42
+2_all OK
+2_tree OK
+2_full OK
+2_symmetric OK
+unrestricted 3 396
+3_all OK
+3_tree OK
+3_full OK
+3_symmetric OK
+depth 1-13 OK

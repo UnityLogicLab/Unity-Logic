@@ -1,0 +1,5 @@
+Recovered and propagated: 2322 Distinct up to permutation: 387
+BDR 387 0
+DR 343 31
+BR 272 86
+BD 383 4

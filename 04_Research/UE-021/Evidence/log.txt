@@ -1,0 +1,22 @@
+isomorphism classes 62
+multiplicity Counter({2: 57, 1: 33, 4: 18, 3: 16, 6: 6})
+modes 37
+2_all 303 130 113 25 26
+2_tree 192 87 82 18 26
+2_full 21 21 21 21 7
+2_symmetric 60 60 58 24 23
+3_all 5790 1306 901 81 179
+3_tree 2998 776 644 53 179
+3_full 35 35 35 35 8
+3_symmetric 274 271 247 56 88
+1 ((2, 2, 1), (1, 2, 1), (2, 1, 0)) ['ab/ab/ab', 'abc/bc/ab+ac'] ((2, 2, 1), (2, 2, 1), (2, 1, 0)) ['ab/ab/ab', 'abc/abc/ab+ac']
+2 ((2, 2, 1), (2, 2, 1), (2, 1, 0)) ['ab/ab/ab', 'abc/abc/ab+ac'] ((2, 2, 1), (2, 2, 1), (1, 1, 1)) ['ab/ab/ab', 'abc/abc/ac+bc']
+[[2, 0, 62, 32, 29, 8, 9], [2, 1, 16, 16, 16, 7, 8], [3, 0, 1026, 264, 189, 22, 45], [3, 1, 61, 60, 56, 15, 24]]
+witness -1 ((3, 3, 3), (2, 3, 2), (2, 2, 2)) ['abc/bc/ab+ac', 'abc/abc/ab+bc', 'abc/ab/ac+bc'] ((3, 3, 3), (2, 3, 2), (2, 2, 2)) ['abc/abc/ab+ac', 'abc/b/ab+bc', 'abc/abc/ac+bc']
+witness 0 ((3, 3, 2), (2, 1, 2), (2, 1, 2)) ['ab/ab/ab', 'abc/ac/ab+bc', 'abc/c/ac+bc'] ((3, 2, 3), (2, 1, 2), (2, 1, 2)) ['ac/ac/ac', 'abc/b/ab+bc', 'abc/ac/ab+bc']
+witness 1 ((3, 2, 2), (3, 1, 1), (2, 2, 0)) ['ab/ab/ab', 'ac/ac/ac', 'abc/a/ab+ac'] ((3, 2, 2), (2, 2, 2), (2, 2, 0)) ['ab/ab/ab', 'ac/ac/ac', 'abc/bc/ab+ac']
+witness 2 ((3, 2, 2), (3, 2, 2), (2, 2, 0)) ['ab/ab/ab', 'ac/ac/ac', 'abc/abc/ab+ac'] ((3, 2, 2), (3, 2, 2), (2, 1, 1)) ['ab/ab/ab', 'ac/ac/ac', 'abc/abc/ab+bc']
+Q with isomorphism 61
+[[1, 2, 2, 2], [2, 16, 16, 16], [3, 61, 60, 61], [4, 145, 140, 145], [5, 250, 237, 250], [6, 330, 309, 330], [7, 330, 309, 330], [8, 250, 237, 250], [9, 146, 141, 146], [10, 64, 63, 64], [11, 20, 20, 20], [12, 5, 5, 5], [13, 1, 1, 1]]
+unrestricted k, models, BCRQ 2 62 42
+unrestricted k, models, BCRQ 3 1026 396

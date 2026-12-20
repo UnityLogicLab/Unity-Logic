@@ -1,0 +1,5 @@
+2 Counter({'total': 7, 'int': 6, 'conn': 6, 'one': 6, 'invisible': 0}) Counter({1: 6})
+3 Counter({'total': 193, 'int': 174, 'conn': 116, 'one': 108, 'invisible': 34}) Counter({1: 108, 2: 66})
+4 Counter({'total': 63775, 'int': 62934, 'invisible': 27398, 'one': 17496, 'conn': 11544}) Counter({2: 44928, 1: 17496, 3: 510})
+maps 40320 inseparable 40192 split 128
+windows OK

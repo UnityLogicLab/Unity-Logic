@@ -1,0 +1,7 @@
+All tests passed: normalization, marginal equivalence, zero-risk, limiting architectures.
+central mean 0.632 P>=3 6.28% P(R&C) 3.62% ever50 64.51% recover10 70.52% mean_recovery 9.09
+closed_peer mean 0.833 P>=3 5.51% P(R&C) 2.94% ever50 47.64% recover10 23.35% mean_recovery 20.5
+mixed_single mean 0.647 P>=3 4.59% P(R&C) 3.62% ever50 55.39% recover10 46.18% mean_recovery 13.07
+mixed_dual mean 0.506 P>=3 2.97% P(R&C) 2.26% ever50 42.56% recover10 53.66% mean_recovery 11.56
+mixed_protected mean 0.326 P>=3 1.26% P(R&C) 1.16% ever50 28.03% recover10 87.74% mean_recovery 6.56
+Wrote baseline, trajectories, transitions, recovery, sensitivity, stress and coupled decisions.

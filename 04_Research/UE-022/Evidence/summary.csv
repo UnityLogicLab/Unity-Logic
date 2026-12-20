@@ -1,0 +1,10 @@
+condition,families,joint_allowed,joint_only
+all,8191,4096,1
+symmetric,15,8,1
+reverse,127,64,1
+both,7,4,1
+equal_rank,343,172,1
+priority,63,32,1
+priority_symmetric,1,1,1
+priority_reverse,1,1,1
+priority_equal,1,1,1

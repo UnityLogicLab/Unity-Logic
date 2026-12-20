@@ -1,0 +1,13 @@
+start,threshold,stage,live,fixed,new_fixed,period2,distinct_fixed
+2,2,base,1016,0,0,1016,0
+2,2,control,1040,0,0,1040,0
+2,2,early,1078,0,0,1078,0
+2,2,late,2205,56,56,2149,5
+2,3,base,0,0,0,0,0
+2,3,control,0,0,0,0,0
+2,3,early,0,0,0,0,0
+2,3,late,0,0,0,0,0
+3,2,base,3765,23,6,3742,23
+3,2,control,3850,17,7,3833,16
+3,2,early,4040,54,25,3986,47
+3,2,late,6767,534,523,6233,179

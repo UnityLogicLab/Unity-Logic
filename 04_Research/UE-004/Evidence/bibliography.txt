@@ -1,0 +1,122 @@
+БИБЛИОГРАФИЯ
+Свод Единства. Систематизированное изложение оснований, принципов и положений Учения Единства. Редакция FR v1.2.
+Основания Единства. Учение Единства. Книга III.
+Закономерности Единства. Учение Единства. Книга IV. Часть 1.
+Закономерности Единства. Учение Единства. Книга IV. Часть 2.
+Теория Единства. Математические основания, доказательства и научная верификация. Учение Единства. Книга V.
+Von Bertalanffy L. General System Theory: Foundations, Development, Applications. New York: George Braziller, 1968.
+Ashby W. R. An Introduction to Cybernetics. London: Chapman & Hall, 1956.
+Simon H. A. The Architecture of Complexity // Proceedings of the American Philosophical Society. 1962. Vol. 106, No. 6. P. 467–482.
+Nicolis G., Prigogine I. Self-Organization in Nonequilibrium Systems: From Dissipative Structures to Order through Fluctuations. New York: Wiley, 1977.
+Haken H. Synergetics: An Introduction. Berlin: Springer, 1977.
+Newman M. E. J. Networks: An Introduction. Oxford: Oxford University Press, 2010.
+Orth J. D., Thiele I., Palsson B. Ø. What Is Flux Balance Analysis? // Nature Biotechnology. 2010. Vol. 28. P. 245–248.
+Strogatz S. H. From Kuramoto to Crawford: Exploring the Onset of Synchronization in Populations of Coupled Oscillators // Physica D: Nonlinear Phenomena. 2000. Vol. 143. P. 1–20.
+Edelman G. M., Gally J. A. Degeneracy and Complexity in Biological Systems // Proceedings of the National Academy of Sciences. 2001. Vol. 98, No. 24. P. 13763–13768.
+Tilman D., Reich P. B., Knops J. M. H. Biodiversity and Ecosystem Stability in a Decade-Long Grassland Experiment // Nature. 2006. Vol. 441. P. 629–632.
+Holling C. S. Resilience and Stability of Ecological Systems // Annual Review of Ecology and Systematics. 1973. Vol. 4. P. 1–23.
+Aubin J.-P. Viability Theory. Boston: Birkhäuser, 1991.
+May R. M. Will a Large Complex System Be Stable? // Nature. 1972. Vol. 238. P. 413–414.
+Allesina S., Tang S. Stability Criteria for Complex Ecosystems // Nature. 2012. Vol. 483. P. 205–208.
+Buldyrev S. V., Parshani R., Paul G., Stanley H. E., Havlin S. Catastrophic Cascade of Failures in Interdependent Networks // Nature. 2010. Vol. 464. P. 1025–1028.
+Maynard Smith J., Szathmáry E. The Major Transitions in Evolution. Oxford: Oxford University Press, 1995.
+Michod R. E. Evolution of Individuality during the Transition from Unicellular to Multicellular Life // Proceedings of the National Academy of Sciences. 2007. Vol. 104, Suppl. 1. P. 8613–8618.
+Rumelhart D. E., Hinton G. E., Williams R. J. Learning Representations by Back-Propagating Errors // Nature. 1986. Vol. 323. P. 533–536.
+Kalman R. E. On the General Theory of Control Systems // Proceedings of the First International Congress of the International Federation of Automatic Control. Moscow, 1960.
+Shannon C. E. A Mathematical Theory of Communication // Bell System Technical Journal. 1948. Vol. 27. P. 379–423, 623–656.
+Blackwell D. Equivalent Comparisons of Experiments // Annals of Mathematical Statistics. 1953. Vol. 24, No. 2. P. 265–272.
+Winsberg E. Science in the Age of Computer Simulation. Chicago: University of Chicago Press, 2010.
+Kerr N. L. HARKing: Hypothesizing After the Results Are Known // Personality and Social Psychology Review. 1998. Vol. 2, No. 3. P. 196–217.
+Nosek B. A., Ebersole C. R., DeHaven A. C., Mellor D. T. The Preregistration Revolution // Proceedings of the National Academy of Sciences. 2018. Vol. 115, No. 11. P. 2600–2606.
+Peng R. D. Reproducible Research in Computational Science // Science. 2011. Vol. 334. P. 1226–1227.
+Sandve G. K., Nekrutenko A., Taylor J., Hovig E. Ten Simple Rules for Reproducible Computational Research // PLOS Computational Biology. 2013. Vol. 9, No. 10. e1003285.
+Popper K. R. The Logic of Scientific Discovery. London: Hutchinson, 1959.
+Worrall J. Structural Realism: The Best of Both Worlds? // Dialectica. 1989. Vol. 43. P. 99–124.
+Bell E. T. Exponential Numbers // American Mathematical Monthly. 1934. Vol. 41. P. 411–419.
+Pearl J. Causality: Models, Reasoning, and Inference. 2nd ed. Cambridge: Cambridge University Press, 2009.
+Godsil C., Royle G. Algebraic Graph Theory. New York: Springer, 2001.
+Shalizi C. R., Thomas A. C. Homophily and Contagion Are Generically Confounded in Observational Social Network Studies // Sociological Methods & Research. 2011. Vol. 40, No. 2. P. 211–239.
+Hodges W. Model Theory. Cambridge: Cambridge University Press, 1993.
+Li M., Vitányi P. An Introduction to Kolmogorov Complexity and Its Applications. 4th ed. Cham: Springer, 2019.
+Montgomery D. C. Design and Analysis of Experiments. 9th ed. Wiley, 2017.
+Williams P. L., Beer R. D. Nonnegative Decomposition of Multivariate Information. arXiv:1004.2515, 2010.
+Shmueli G. To Explain or to Predict? // Statistical Science. 2010. Vol. 25, No. 3. P. 289–310.
+Pecora L. M., Carroll T. L. Master Stability Functions for Synchronized Coupled Systems // Physical Review Letters. 1998. Vol. 80. P. 2109–2112.
+Scheffer M. et al. Early-Warning Signals for Critical Transitions // Nature. 2009. Vol. 461. P. 53–59.
+Gross T., Blasius B. Adaptive Coevolutionary Networks: A Review // Journal of the Royal Society Interface. 2008. Vol. 5. P. 259–271.
+Jaeger H. The “Echo State” Approach to Analysing and Training Recurrent Neural Networks. GMD Report 148. German National Research Center for Information Technology, 2001.
+Nowak M. A. Five Rules for the Evolution of Cooperation // Science. 2006. Vol. 314. P. 1560–1563.
+Price G. R. Selection and Covariance // Nature. 1970. Vol. 227. P. 520–521.
+Wagner A. The Origins of Evolutionary Innovations: A Theory of Transformative Change in Living Systems. Oxford: Oxford University Press, 2011.
+Hoel E. P., Albantakis L., Tononi G. Quantifying Causal Emergence Shows That Macro Can Beat Micro // Proceedings of the National Academy of Sciences. 2013. Vol. 110, No. 49. P. 19790–19795.
+Kauffman S. A. Investigations. Oxford: Oxford University Press, 2000.
+Tishby N., Pereira F. C., Bialek W. The Information Bottleneck Method // Proceedings of the 37th Annual Allerton Conference on Communication, Control, and Computing. 1999. P. 368–377.
+Tononi G. An Information Integration Theory of Consciousness // BMC Neuroscience. 2004. Vol. 5. Article 42.
+Akaike H. A New Look at the Statistical Model Identification // IEEE Transactions on Automatic Control. 1974. Vol. 19, No. 6. P. 716–723.
+Kerr N. L. HARKing: Hypothesizing After the Results Are Known // Personality and Social Psychology Review. 1998. Vol. 2, No. 3. P. 196–217.
+Nosek B. A., Ebersole C. R., DeHaven A. C., Mellor D. T. The Preregistration Revolution // Proceedings of the National Academy of Sciences. 2018. Vol. 115, No. 11. P. 2600–2606.
+Cronbach L. J., Meehl P. E. Construct Validity in Psychological Tests // Psychological Bulletin. 1955. Vol. 52, No. 4. P. 281–302.
+McKay M. D., Beckman R. J., Conover W. J. A Comparison of Three Methods for Selecting Values of Input Variables in the Analysis of Output from a Computer Code // Technometrics. 1979. Vol. 21, No. 2. P. 239–245.
+Hurlbert S. H. Pseudoreplication and the Design of Ecological Field Experiments // Ecological Monographs. 1984. Vol. 54, No. 2. P. 187–211.
+Wilson E. B. Probable Inference, the Law of Succession, and Statistical Inference // Journal of the American Statistical Association. 1927. Vol. 22. P. 209–212.
+Cohen J. Statistical Power Analysis for the Behavioral Sciences. 2nd ed. Hillsdale: Lawrence Erlbaum Associates, 1988.
+Lakens D. Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses // Social Psychological and Personality Science. 2017. Vol. 8, No. 4. P. 355–362.
+Wasserstein R. L., Lazar N. A. The ASA Statement on p-Values: Context, Process, and Purpose // American Statistician. 2016. Vol. 70, No. 2. P. 129–133.
+Benjamini Y., Hochberg Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing // Journal of the Royal Statistical Society: Series B. 1995. Vol. 57, No. 1. P. 289–300.
+Sobol’ I. M. Global Sensitivity Indices for Nonlinear Mathematical Models and Their Monte Carlo Estimates // Mathematics and Computers in Simulation. 2001. Vol. 55. P. 271–280.
+Oberkampf W. L., Roy C. J. Verification and Validation in Scientific Computing. Cambridge: Cambridge University Press, 2010.
+Wilson K. G., Kogut J. The Renormalization Group and the ε Expansion // Physics Reports. 1974. Vol. 12, No. 2. P. 75–199.
+National Academies of Sciences, Engineering, and Medicine. Reproducibility and Replicability in Science. Washington, DC: National Academies Press, 2019.
+Nosek B. A. et al. Promoting an Open Research Culture // Science. 2015. Vol. 348. P. 1422–1425.
+Diestel R. Graph Theory. 5th ed. Berlin: Springer, 2017.
+Marker D. Model Theory: An Introduction. New York: Springer, 2002.
+Cameron P. J. Permutation Groups. Cambridge: Cambridge University Press, 1999.
+Harary F., Palmer E. M. Graphical Enumeration. New York: Academic Press, 1973.
+Axler S. Linear Algebra Done Right. 3rd ed. Cham: Springer, 2015.
+Biggs N. Algebraic Graph Theory. 2nd ed. Cambridge: Cambridge University Press, 1993.
+Beth E. W. On Padoa’s Method in the Theory of Definition // Indagationes Mathematicae. 1953. Vol. 15. P. 330–339.
+Bombelli L., Lee J., Meyer D., Sorkin R. D. Space-Time as a Causal Set // Physical Review Letters. 1987. Vol. 59. P. 521–524.
+Hartley R. V. L. Transmission of Information // Bell System Technical Journal. 1928. Vol. 7. P. 535–563.
+Cover T. M., Thomas J. A. Elements of Information Theory. 2nd ed. Hoboken: Wiley, 2006.
+Cayley A. A Theorem on Trees // Quarterly Journal of Pure and Applied Mathematics. 1889. Vol. 23. P. 376–378.
+Flajolet P., Sedgewick R. Analytic Combinatorics. Cambridge: Cambridge University Press, 2009.
+Khalil H. K. Nonlinear Systems. 3rd ed. Prentice Hall, 2002.
+Дополнительные источники по математическим и экспериментальным методам
+Hall P. On Representatives of Subsets // Journal of the London Mathematical Society. 1935. Vol. 10. P. 26–30.
+Ford L. R., Fulkerson D. R. Maximal Flow Through a Network // Canadian Journal of Mathematics. 1956. Vol. 8. P. 399–404.
+Fiedler M. Algebraic Connectivity of Graphs // Czechoslovak Mathematical Journal. 1973. Vol. 23. P. 298–305.
+Chung F. R. K. Spectral Graph Theory. Providence: American Mathematical Society, 1997.
+Boyd S., Vandenberghe L. Convex Optimization. Cambridge: Cambridge University Press, 2004.
+Penrose R. A Generalized Inverse for Matrices // Proceedings of the Cambridge Philosophical Society. 1955. Vol. 51. P. 406–413.
+Wiener N. Extrapolation, Interpolation, and Smoothing of Stationary Time Series. Cambridge, MA: MIT Press, 1949.
+Rockafellar R. T. Convex Analysis. Princeton: Princeton University Press, 1970.
+Markowitz H. Portfolio Selection // Journal of Finance. 1952. Vol. 7, No. 1. P. 77–91.
+Daniels H. E. The Statistical Theory of the Strength of Bundles of Threads. I // Proceedings of the Royal Society of London. Series A. 1945. Vol. 183. P. 405–435.
+Pradhan S., Hansen A., Chakrabarti B. K. Failure Processes in Elastic Fiber Bundles // Reviews of Modern Physics. 2010. Vol. 82. P. 499–555.
+Watts D. J. A Simple Model of Global Cascades on Random Networks // Proceedings of the National Academy of Sciences. 2002. Vol. 99. P. 5766–5771.
+Kuramoto Y. Chemical Oscillations, Waves, and Turbulence. Berlin: Springer, 1984.
+Acebrón J. A., Bonilla L. L., Pérez Vicente C. J., Ritort F., Spigler R. The Kuramoto Model: A Simple Paradigm for Synchronization Phenomena // Reviews of Modern Physics. 2005. Vol. 77. P. 137–185.
+Arenas A., Díaz-Guilera A., Kurths J., Moreno Y., Zhou C. Synchronization in Complex Networks // Physics Reports. 2008. Vol. 469. P. 93–153.
+Dörfler F., Bullo F. Synchronization in Complex Networks of Phase Oscillators: A Survey // Automatica. 2014. Vol. 50. P. 1539–1564.
+Wiley D. A., Strogatz S. H., Girvan M. The Size of the Sync Basin // Chaos. 2006. Vol. 16. Article 015103.
+Skardal P. S., Taylor D., Sun J. Optimal Synchronization of Complex Networks // Physical Review Letters. 2014. Vol. 113. Article 144101.
+Boccaletti S., Latora V., Moreno Y., Chavez M., Hwang D.-U. Complex Networks: Structure and Dynamics // Physics Reports. 2006. Vol. 424. P. 175–308.
+Gross T., Sayama H. (eds.). Adaptive Networks: Theory, Models and Applications. Berlin: Springer, 2009.
+Holland J. H. Adaptation in Natural and Artificial Systems. Ann Arbor: University of Michigan Press, 1975.
+Kauffman S. A. The Origins of Order: Self-Organization and Selection in Evolution. Oxford: Oxford University Press, 1993.
+Kemeny J. G., Snell J. L. Finite Markov Chains. Princeton: D. Van Nostrand, 1960.
+Norris J. R. Markov Chains. Cambridge: Cambridge University Press, 1997.
+Von Neumann J. Probabilistic Logics and the Synthesis of Reliable Organisms from Unreliable Components // Shannon C. E., McCarthy J. (eds.). Automata Studies. Princeton: Princeton University Press, 1956. P. 43–98.
+Barlow R. E., Proschan F. Statistical Theory of Reliability and Life Testing: Probability Models. New York: Holt, Rinehart and Winston, 1975.
+Queller D. C., Strassmann J. E. Beyond Society: The Evolution of Organismality // Philosophical Transactions of the Royal Society B. 2009. Vol. 364. P. 3143–3155.
+West S. A., Fisher R. M., Gardner A., Kiers E. T. Major Evolutionary Transitions in Individuality // Proceedings of the National Academy of Sciences. 2015. Vol. 112, No. 33. P. 10112–10119.
+Godfrey-Smith P. Darwinian Populations and Natural Selection. Oxford: Oxford University Press, 2009.
+Krakauer D. C., Bertschinger N., Olbrich E., Flack J. C., Ay N. The Information Theory of Individuality // Theory in Biosciences. 2020. Vol. 139. P. 209–223.
+Ashby W. R. Design for a Brain: The Origin of Adaptive Behaviour. London: Chapman & Hall, 1952.
+Maturana H. R., Varela F. J. Autopoiesis and Cognition: The Realization of the Living. Dordrecht: D. Reidel, 1980.
+Bar-Yam Y. Dynamics of Complex Systems. Reading, MA: Addison-Wesley, 1997.
+Mitchell M. Complexity: A Guided Tour. Oxford: Oxford University Press, 2009.
+Levin S. A. The Problem of Pattern and Scale in Ecology // Ecology. 1992. Vol. 73, No. 6. P. 1943–1967.
+Kitano H. Biological Robustness // Nature Reviews Genetics. 2004. Vol. 5. P. 826–837.
+Carlson J. M., Doyle J. Complexity and Robustness // Proceedings of the National Academy of Sciences. 2002. Vol. 99, Suppl. 1. P. 2538–2545.
+Wagner A. Robustness and Evolvability in Living Systems. Princeton: Princeton University Press, 2005.

@@ -1,0 +1,6 @@
+n,models,graph_reducts,label_fiber,label_reducts,graph_fiber,restricted_models,parity_vectors,parity_fiber
+1,2,1,2,2,1,1,1,1
+2,8,2,4,4,2,2,2,1
+3,64,8,8,8,8,8,4,2
+4,1024,64,16,16,64,64,8,8
+5,32768,1024,32,32,1024,1024,16,64

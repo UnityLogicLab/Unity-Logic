@@ -1,0 +1,8 @@
+mixed 2 3 210 10 2 ('ADE BCF', 100, 17, 102, -1) ('ADE BCF', 100, 17, 102, -1) -1
+mixed 3 2 680 15 2 ('AE BF CD', 100, 35, 70, -1) ('AE BF CD', 100, 35, 70, -1) -1
+mixed 3 4 680 485 15 ('ABCD ACEF BDEF', 100, 100, 67, 100) ('ABCD ABCD ABEF', 100, 71, 67, -1) 103
+mixed 4 3 8855 5070 85 ('ABC ADE BDF CEF', 100, 100, 50, 67) ('ABC ABC ABD AEF', 100, 71, 50, -1) 142
+equal 2 3 210 10 10 ('ABC DEF', 15, 3, 15, -1) ('ABC DEF', 15, 3, 15, -1) -1
+equal 3 2 680 15 15 ('AB CD EF', 15, 6, 10, -1) ('AB CD EF', 15, 6, 10, -1) -1
+equal 3 4 680 485 15 ('ABCD ABEF CDEF', 15, 15, 10, 15) ('ABCD ABCD ABEF', 15, 6, 10, -1) 15
+equal 4 3 8855 5070 85 ('ABC ABD CEF DEF', 15, 15, 8, 10) ('ABC ABC ADE ADF', 15, 10, 8, -1) 15

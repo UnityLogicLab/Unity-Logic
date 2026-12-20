@@ -1,0 +1,2 @@
+OK: 6720 injective ordered codes, 6 monotone, 1 unordered basis.
+OK: 31 subsets, 16 exact families, 11 graded pairs with all three thresholds, 6-profile extension.

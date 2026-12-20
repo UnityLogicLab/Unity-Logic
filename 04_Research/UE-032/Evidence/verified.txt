@@ -1,0 +1,2 @@
+pairs 100 single perturbations distinct 2400
+[{'A': '12477421', 'B': '17244271', 'joint': '1', 'each': '1', 'rank_A': '4', 'rank_B': '4'}, {'A': '12477421', 'B': '60533506', 'joint': '1', 'each': '1', 'rank_A': '4', 'rank_B': '4'}, {'A': '65300356', 'B': '17244271', 'joint': '1', 'each': '1', 'rank_A': '4', 'rank_B': '4'}, {'A': '65300356', 'B': '60533506', 'joint': '1', 'each': '1', 'rank_A': '4', 'rank_B': '4'}]

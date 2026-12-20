@@ -1,0 +1,17 @@
+K,dt,trials,mode,candidates,runs_with_candidate,passing_groups,runs_pass
+0.16,0.1,32,adaptive,453,32,318,32
+0.16,0.1,32,fixed,2,1,0,0
+0.16,0.1,32,blind,0,0,0,0
+0.16,0.1,32,uncoupled,5,2,0,0
+0.32,0.1,32,adaptive,689,32,470,32
+0.32,0.1,32,fixed,2,1,0,0
+0.32,0.1,32,blind,5,3,0,0
+0.32,0.1,32,uncoupled,5,2,0,0
+0.64,0.1,32,adaptive,777,32,178,21
+0.64,0.1,32,fixed,2,1,0,0
+0.64,0.1,32,blind,5,2,4,2
+0.64,0.1,32,uncoupled,5,2,0,0
+0.32,0.05,8,adaptive,143,8,103,8
+0.32,0.05,8,fixed,0,0,0,0
+0.32,0.05,8,blind,0,0,0,0
+0.32,0.05,8,uncoupled,4,1,0,0

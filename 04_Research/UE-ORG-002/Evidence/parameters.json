@@ -1,0 +1,26 @@
+{
+  "q0": 0.06,
+  "q1": 0.3,
+  "shock_start": 0.08,
+  "shock_end": 0.5,
+  "r": [
+    0.5,
+    0.5,
+    0.25,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "scale": 1.0,
+  "accept_captured0": 0.25,
+  "accept_captured1": 0.65,
+  "accept_clean0": 0.9,
+  "accept_clean1": 0.75,
+  "tries": 2,
+  "internal": 0.1,
+  "external_base": 0.02,
+  "external_protected": 0.18,
+  "external_crisis_multiplier": 0.4,
+  "internal_crisis_multiplier": 0.5,
+  "sync": 0.0,
+  "horizon": 50
+}

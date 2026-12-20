@@ -1,0 +1,7 @@
+view,states,unique,best_full,best_first,best_AB,max_group,best_hidden_of_240
+total,1,0,1,20,60,120,120
+degrees,14,0,14,40,96,12,120
+edges,20,0,20,40,120,6,120
+local,96,72,96,108,120,2,120
+without_A,73,42,73,95,120,6,120
+journal,120,120,120,120,120,1,120

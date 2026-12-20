@@ -1,0 +1,56 @@
+seed          1128
+n             5264
+shuffled_n    4459
+late          2205
+matched        926
+shuffled       926
+dtype: int64 48 48
+                         live  fixed  new_fixed  period2  distinct_fixed
+start threshold stage                                                   
+2     2         base     1016      0          0     1016               0
+                control  1040      0          0     1040               0
+                early    1078      0          0     1078               0
+                late     2205     56         56     2149               5
+      3         base        0      0          0        0               0
+                control     0      0          0        0               0
+                early       0      0          0        0               0
+                late        0      0          0        0               0
+3     2         base     3765     23          6     3742              23
+                control  3850     17          7     3833              16
+                early    4040     54         25     3986              47
+                late     6767    534        523     6233             179
+         correlation  triangles        swaps
+stage                                       
+base        0.012086   5.020833     0.000000
+control    -0.004983   4.270833  1516.500000
+early       0.390671   7.229167    44.812500
+late        0.698192  21.083333    64.854167
+         seed  order  live   new  distinct
+stage                                     
+control  5640    480  3160  3160      1755
+late     5640    480  8737  8737      2109
+48 0 0 4.893313172043011 [4.52788978 5.2671371 ]
+48 0 0 4.684979838709678 [4.38172043 4.98067876]
+stage    order
+control  0         626
+         1         637
+         2         635
+         3         630
+         4         632
+late     0        1747
+         1        1718
+         2        1763
+         3        1776
+         4        1733
+Name: new, dtype: int64 stage
+late    5
+dtype: int64
+stage
+base       32
+control    32
+early      36
+late       54
+dtype: int64 stage
+control    24.4
+late       40.6
+dtype: float64

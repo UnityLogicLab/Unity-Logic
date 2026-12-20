@@ -1,0 +1,10 @@
+loss 0 116352
+loss 1 16426096
+loss 2 219024
+loss 3 14784
+loss 4 960
+loss 5 0
+loss 6 0
+loss 7 0
+loss 8 0
+exact 256 frozen 256 phase_permutation 6144 reversible 40320 exact_reversible 16

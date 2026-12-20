@@ -1,0 +1,4 @@
+2 {'graphs': 2, 'connected': 1, 'views': 2, 'cuts': 2, 'empty': 1, 'mixed': 0, 'good': 2, 'preserved': 1, 'noncomplete': 0}
+3 {'graphs': 8, 'connected': 4, 'views': 32, 'cuts': 24, 'empty': 6, 'mixed': 9, 'good': 20, 'apparent': 6, 'preserved': 16, 'noncomplete': 3}
+4 {'graphs': 64, 'connected': 38, 'views': 896, 'cuts': 448, 'empty': 44, 'mixed': 259, 'good': 432, 'apparent': 198, 'preserved': 532, 'noncomplete': 169}
+5 {'graphs': 1024, 'connected': 728, 'views': 52224, 'cuts': 15360, 'empty': 480, 'mixed': 11565, 'good': 20704, 'apparent': 9760, 'preserved': 37128, 'noncomplete': 15347}

@@ -1,0 +1,4 @@
+2 {'graphs': 1, 'histories': 1, 'intact': 0, 'both': 0, 'orders': 2, 'add': 2, 'remove': 2}
+3 {'graphs': 4, 'histories': 108, 'intact': 6, 'both': 1, 'orders': 24, 'add': 24, 'remove': 6}
+4 {'graphs': 38, 'histories': 8204040, 'intact': 1163400, 'both': 10, 'orders': 912, 'add': 912, 'remove': 240}
+5 {'graphs': 728, 'orders': 87360, 'add': 87360, 'remove': 28560}
