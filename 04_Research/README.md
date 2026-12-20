@@ -38,3 +38,9 @@ Reassembled SHA-256 checksums:
 - `sim0.32_0.1.npz`: `d674991b3add40de53b3154ba7a6875893487e264d4f74015e66de8b840a3b74`
 
 [Expanded file checksums](../09_Revisions/Unity_Research_Expanded_v1.sha256). Research code was archived, not executed.
+
+### Organizational research
+
+- [UE-ORG-001 working report v0.1](UE-ORG-001/UE-ORG-001_Report_v0.1.docx) and [evidence](UE-ORG-001/Evidence/README.txt). This is not an approved charter.
+- UE-ORG-002–004: the articles and the expanded evidence are retained in their corresponding study directories or linked above.
+- [UE-042 report (PDF)](UE-042/UE-042_Report.pdf).

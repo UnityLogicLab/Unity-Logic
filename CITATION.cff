@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Для цитирования укажите конкретную редакцию Свода или номер исследования UE, когда они доступны."
-title: "Unity Logic — Учение Единства"
+message: "For research citations, use the authors and version declared in the specific work. This entry identifies the repository at project level only."
+title: "Unity Logic Laboratory"
+type: software
 authors:
-  - family-names: "Епихин"
-    given-names: "Дмитрий"
+  - name: "Unity Logic Laboratory"
 repository-code: "https://github.com/UnityLogicLab/Unity-Logic"
