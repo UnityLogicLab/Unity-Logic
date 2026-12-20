@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Для цитирования укажите конкретную редакцию Свода или номер исследования UE, когда они доступны."
+title: "Unity Logic — Учение Единства"
+authors:
+  - family-names: "Епихин"
+    given-names: "Дмитрий"
+repository-code: "https://github.com/UnityLogicLab/Unity-Logic"
