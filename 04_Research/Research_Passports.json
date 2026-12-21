@@ -5934,6 +5934,170 @@
           "note_ru": "Есть исходные входы и проверочные инструкции; независимый пересчёт не заменяет запуска поставляемых скриптов."
         }
       }
+    },
+    {
+      "id": "UE-064",
+      "title_ru": "Атлас онтологических оснований реальности",
+      "summary_ru": "Сопоставление онтологических традиций и четырёх формальных моделей зависимости; границы вывода из наличия, различий и отношений.",
+      "direction_ru": "PR-06 · Атлас онтологических оснований реальности",
+      "scope": "main",
+      "version": "v1.0",
+      "source": "04_Research/UE-064/UE-064_Ontology_v1.0.md",
+      "source_git_blob": "8f1e90ba4bf1404fdf0cf9c3d0e93b3ed884ba09",
+      "report_git_blobs": {
+        "04_Research/UE-064/UE-064_Ontology_v1.0.md": "8f1e90ba4bf1404fdf0cf9c3d0e93b3ed884ba09"
+      },
+      "folder": "04_Research/UE-064",
+      "materials": {
+        "analysis": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.md"
+          ],
+          "note_ru": "Полный текст первого цикла, без внешней экспертизы."
+        },
+        "report": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.md"
+          ],
+          "note_ru": "Исходный Markdown; идентичная копия внутри оригинального ZIP."
+        },
+        "methods": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.md",
+            "07_Research_Programs/PR-06/PR-06_UE-064_Ontology_Protocol_v1.0.md"
+          ],
+          "note_ru": "Логический и историко-сравнительный протокол."
+        },
+        "evidence": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.zip"
+          ],
+          "note_ru": "Корпус, возражения и контрмодели; первоисточники сверены не полностью."
+        },
+        "code": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.zip"
+          ],
+          "note_ru": "Вложенный сценарий сборки, не код научного эксперимента."
+        },
+        "inputs": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.zip"
+          ],
+          "note_ru": "Реестр текстовых источников и разборов; не первичные экспериментальные данные."
+        },
+        "results": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.md",
+            "04_Research/UE-064/UE-064_Ontology_v1.0.zip"
+          ],
+          "note_ru": "Гипотезы поисковые; ограничения и отрицательные результаты сохранены."
+        },
+        "revisions": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.zip"
+          ],
+          "note_ru": "В ZIP сохранены промежуточные редакции."
+        },
+        "reproduction": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-064/UE-064_Ontology_v1.0.md",
+            "04_Research/UE-064/UE-064_Ontology_v1.0.zip"
+          ],
+          "note_ru": "Логические проверки описаны; сверка всей историографии не проводилась."
+        }
+      }
+    },
+    {
+      "id": "UE-065",
+      "title_ru": "Когда многое образует одно целое?",
+      "summary_ru": "Внутренний интегральный синтез UE-062, UE-063 и UE-064; функциональное единство и границы вывода о субъективности и общем основании.",
+      "direction_ru": "Интегральный синтез феноменологии, науки и онтологии",
+      "scope": "main",
+      "version": "v1.0",
+      "source": "04_Research/UE-065/UE-065_Synthesis_v1.0.md",
+      "source_git_blob": "34ca0e574940ff892ceb99ae3002a04da44f7944",
+      "report_git_blobs": {
+        "04_Research/UE-065/UE-065_Synthesis_v1.0.md": "34ca0e574940ff892ceb99ae3002a04da44f7944"
+      },
+      "folder": "04_Research/UE-065",
+      "materials": {
+        "analysis": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.md"
+          ],
+          "note_ru": "Полный текст первого цикла, без внешней экспертизы."
+        },
+        "report": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.md"
+          ],
+          "note_ru": "Исходный Markdown; идентичная копия внутри оригинального ZIP."
+        },
+        "methods": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.md",
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.zip"
+          ],
+          "note_ru": "Сопоставление трёх работ, контрпримеры и анализ устойчивости разметки."
+        },
+        "evidence": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.zip"
+          ],
+          "note_ru": "Маршруты и сопоставление аргументов; не независимое эмпирическое подтверждение."
+        },
+        "code": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.zip"
+          ],
+          "note_ru": "Вложенный сценарий проверки разметки; при приёмке не запускался."
+        },
+        "inputs": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.zip"
+          ],
+          "note_ru": "Маршруты разметки и выборки входных материалов; полный контекст в исходных исследованиях."
+        },
+        "results": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.md",
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.zip"
+          ],
+          "note_ru": "Гипотезы поисковые; ограничения и отрицательные результаты сохранены."
+        },
+        "revisions": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.zip"
+          ],
+          "note_ru": "В ZIP сохранены промежуточные редакции."
+        },
+        "reproduction": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.md",
+            "04_Research/UE-065/UE-065_Synthesis_v1.0.zip"
+          ],
+          "note_ru": "Статистика включённой разметки пересчитана отдельно; смысловая разметка не воспроизводилась вслепую."
+        }
+      }
     }
   ]
 }
