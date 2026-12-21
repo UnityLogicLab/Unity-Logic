@@ -6,7 +6,7 @@ Independent interdisciplinary research laboratory exploring ontology, consciousn
 
 ## Разделы
 
-- [Свод Единства FRv2.4](02_Codex/README.md): DOCX, PDF и XLSX.
+- [Свод Единства FRv2.5](02_Codex/README.md): DOCX, PDF и XLSX.
 - [Лаборатория](03_Laboratory/README.md): стратегия, регламент, методология и протоколы.
 - [Единый реестр исследований UE](04_Research/README.md): работы по номерам, отчёты, методики, код, данные и ревизии. [Таблица комплектности (CSV)](04_Research/Research_Completeness.csv).
 - [Феноменология](05_Phenomenology/README.md), [библиография и доказательная база](06_Bibliography/README.md), [исследовательские программы](07_Research_Programs/README.md).

@@ -1,9 +1,12 @@
 # Свод Единства
 
-Актуальные и зафиксированные редакции Свода, PDF и Excel-реестр.
+## Действующая исследовательская редакция FRv2.5
 
-## UNITY-SYNC 2026-12-20
+Редакция собрана из проверенных файлов RC2 без изменения их содержимого. 40 глав, 1 844 положения. Уточнены десять формулировок; нумерация, классы и оценки О · Ф · Н сохранены.
 
-- [Unity_Codex_FRv2.4.xlsx](Unity_Codex_FRv2.4.xlsx)
-- [Unity_Codex_FRv2.4.pdf](Unity_Codex_FRv2.4.pdf)
-- [Unity_Codex_FRv2.4.docx](Unity_Codex_FRv2.4.docx)
+- [PDF](Unity_Codex_FRv2.5.pdf) · [DOCX](Unity_Codex_FRv2.5.docx) · [Excel](Unity_Codex_FRv2.5.xlsx).
+- [UE-066: полный отчёт и журнал правок](../04_Research/UE-066/README.md). В PDF журнал доступен по ссылке на титуле (с. 195).
+
+## Предыдущая редакция FRv2.4
+
+- [PDF](Unity_Codex_FRv2.4.pdf) · [DOCX](Unity_Codex_FRv2.4.docx) · [Excel](Unity_Codex_FRv2.4.xlsx).

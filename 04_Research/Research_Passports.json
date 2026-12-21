@@ -6098,6 +6098,85 @@
           "note_ru": "Статистика включённой разметки пересчитана отдельно; смысловая разметка не воспроизводилась вслепую."
         }
       }
+    },
+    {
+      "id": "UE-066",
+      "title_ru": "От интегрального синтеза к редакции Свода FRv2.5",
+      "summary_ru": "Внутреннее сопоставление синтеза со Сводом; проверка границ выводов о триаде, динамике и субъективности, обоснование десяти редакционных правок.",
+      "direction_ru": "Интегральный синтез и сопоставление со Сводом",
+      "scope": "main",
+      "version": "v1.1",
+      "source": "04_Research/UE-066/UE-066_Revision_v1.1.md",
+      "source_git_blob": "6f00f5e41f4f530fd8c4f49d014964f330225b3a",
+      "report_git_blobs": {
+        "04_Research/UE-066/UE-066_Revision_v1.1.md": "6f00f5e41f4f530fd8c4f49d014964f330225b3a"
+      },
+      "folder": "04_Research/UE-066",
+      "materials": {
+        "analysis": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-066/UE-066_Revision_v1.1.md"
+          ],
+          "note_ru": "Полный текст и включённый этап I."
+        },
+        "report": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-066/UE-066_Revision_v1.1.md"
+          ],
+          "note_ru": "Внутренняя логическая проверка; не независимая эмпирическая экспертиза."
+        },
+        "methods": {
+          "status": "in_report",
+          "paths": [
+            "04_Research/UE-066/UE-066_Revision_v1.1.md"
+          ],
+          "note_ru": "Карта сопоставлений и проверка на контрпримерах."
+        },
+        "evidence": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-066/UE-066_Revision_v1.1.md",
+            "04_Research/UE-066/UE-066_FRv2.5_RC2_Changes.md"
+          ],
+          "note_ru": "Прослеживание аргументов и примеры; новых эмпирических данных нет."
+        },
+        "code": {
+          "status": "not_applicable",
+          "paths": [],
+          "note_ru": "Исполняемый расчёт для UE-066 не заявлен."
+        },
+        "inputs": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-066/UE-066_Revision_v1.1.md"
+          ],
+          "note_ru": "Исходные редакции и исследования перечислены в отчёте и карточке работы."
+        },
+        "results": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-066/UE-066_Revision_v1.1.md",
+            "04_Research/UE-066/UE-066_FRv2.5_RC2_Changes.md"
+          ],
+          "note_ru": "Логические выводы, ограничения и пояснения к десяти правкам."
+        },
+        "revisions": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-066/UE-066_FRv2.5_RC2_Changes.md"
+          ],
+          "note_ru": "FRv2.4, RC1 и RC2 сопоставлены по изменённым положениям."
+        },
+        "reproduction": {
+          "status": "in_report",
+          "paths": [
+            "04_Research/UE-066/UE-066_Revision_v1.1.md"
+          ],
+          "note_ru": "Контрпримеры описаны в тексте; не натурная репликация."
+        }
+      }
     }
   ]
 }
