@@ -5852,6 +5852,88 @@
           "note_ru": "Исполняемый сценарий не установлен или отдельной инструкции нет."
         }
       }
+    },
+    {
+      "id": "UE-063",
+      "title_ru": "Обобщённый атлас научных положений и междисциплинарных закономерностей",
+      "summary_ru": "Первый цикл: каталог научных положений, сравнение способов группировки, проверка границ переноса и модельное исследование сроков восстановления.",
+      "direction_ru": "PR-05 · Обобщённый атлас научных теорий и открытий",
+      "scope": "main",
+      "version": "v1.1",
+      "source": "04_Research/UE-063/UE-063_Science_Atlas_v1.1.pdf",
+      "source_git_blob": "47dde6f717b96670d755941bef73aa5992f3f97c",
+      "report_git_blobs": {
+        "04_Research/UE-063/UE-063_Science_Atlas_v1.1.pdf": "47dde6f717b96670d755941bef73aa5992f3f97c"
+      },
+      "folder": "04_Research/UE-063",
+      "materials": {
+        "analysis": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.pdf"
+          ],
+          "note_ru": "Переданный обзор первого цикла; не внешняя экспертиза."
+        },
+        "report": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.pdf"
+          ],
+          "note_ru": "Отдельно переданный PDF; PDF внутри ZIP не тождествен побайтно."
+        },
+        "methods": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.pdf",
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.zip",
+            "07_Research_Programs/PR-05/Program_v1.1.md"
+          ],
+          "note_ru": "Методика, протоколы стадий и пределы переноса."
+        },
+        "evidence": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.zip"
+          ],
+          "note_ru": "Ссылки и модельные проверки; корпус не прошёл полную сверку утверждений с первичными данными."
+        },
+        "code": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.zip"
+          ],
+          "note_ru": "Скрипты внутри исходного архива; не запускались при приёмке."
+        },
+        "inputs": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.zip"
+          ],
+          "note_ru": "Сохранены авторские входы и таблицы; первичные данные внешних публикаций не комплектованы."
+        },
+        "results": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.pdf",
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.zip"
+          ],
+          "note_ru": "Сохранены отрицательные результаты, ограничения и условные выводы."
+        },
+        "revisions": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.zip"
+          ],
+          "note_ru": "Исходные промежуточные редакции включены в ZIP."
+        },
+        "reproduction": {
+          "status": "partial",
+          "paths": [
+            "04_Research/UE-063/UE-063_Science_Atlas_v1.1.zip"
+          ],
+          "note_ru": "Есть исходные входы и проверочные инструкции; независимый пересчёт не заменяет запуска поставляемых скриптов."
+        }
+      }
     }
   ]
 }
