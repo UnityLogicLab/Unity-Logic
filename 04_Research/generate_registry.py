@@ -108,7 +108,8 @@ def link(p,label):
     rel=posixpath.relpath(p,SECTION)
     return "["+esc(label)+"]("+quote(rel,safe="/._-")+")"
 
-def generated(doc):
+def generated(doc,reader_ids=None):
+    reader_ids=reader_ids or set()
     rows=sorted(doc["studies"],key=lambda p:key(p["id"]))
     out=[BEGIN,"# Навигационный реестр исследований Лаборатории Единства","",
          f"Всего **{len(rows)}** исследовательских идентификаторов. Полный анализ, аргументацию и выводы открывайте из карточки работы. Если они находятся в одном отчёте, ссылка одна. Код и архивные инструкции перечислены без заявления о воспроизводимости.",
@@ -127,6 +128,8 @@ def generated(doc):
                 continue
             out+=["### "+i,"","**"+esc(p["title_ru"])+"**","",esc(p["summary_ru"]),"",
                  "Направление: "+esc(p["direction_ru"])+". Редакция: "+esc(p["version"])+". "+link(p["folder"],"Папка")+" · "+link(p["source"],"Источник паспорта")+".",""]
+            if i.lower() in reader_ids:
+                out+=[f"**[Понятное описание и текст исследования](Reader/README.md#{i.lower()})**",""]
             for k,l in zip(FIELDS,LABELS):
                 m=p["materials"][k]
                 if k=="analysis" and m["paths"]==p["materials"]["report"]["paths"]:
@@ -191,7 +194,16 @@ def main(args=None):
         doc=json.loads(read_text(root/META))
         validate(doc,files,dirs,get_blob)
         old=read_text(root/MD) if (root/MD).exists() else ""
-        targets={MD:combine(old,generated(doc)),CSV:csv_text(doc)}
+        reader_ids=set()
+        reader_path=SECTION+"/Reader/README.md"
+        if reader_path in files or (root/reader_path).is_file():
+            require((root/reader_path).is_file(),"reader guide must be available in check workspace")
+            reader_text=read_text(root/reader_path)
+            markers=re.findall(r'^<a id="(ue-[a-z0-9-]+)"></a>\s*$',reader_text,re.M)
+            require(len(markers)==len(set(markers)),"duplicate reader anchors")
+            reader_ids=set(markers)
+            require(reader_ids <= {x["id"].lower() for x in doc["studies"]},"reader guide contains unknown IDs")
+        targets={MD:combine(old,generated(doc,reader_ids)),CSV:csv_text(doc)}
         newfiles={MD,CSV,META,SECTION+"/Research_Passport_Format.md"}
         newfiles={p for p in newfiles if p in targets or (root/p).is_file()}
         link_count=check_markdown_links(root,targets[MD],files|newfiles,dirs)
