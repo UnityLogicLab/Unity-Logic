@@ -6177,6 +6177,91 @@
           "note_ru": "Контрпримеры описаны в тексте; не натурная репликация."
         }
       }
+    },
+    {
+      "id": "UE-067",
+      "title_ru": "Математические модели целостности и проективно-модальный подход В. И. Моисеева",
+      "summary_ru": "Конечные модели проекций, отношений высших порядков, устойчивости, локальной адаптации, барьеров, потенциала и факторизации динамики; сопоставление с Моисеевым без отождествления аксиоматик.",
+      "direction_ru": "Математическая философия и формализация связанности",
+      "scope": "main",
+      "version": "v1.1",
+      "source": "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.md",
+      "source_git_blob": "6932e1f9b6bd12c49ef6a98b388bf22a2f8468df",
+      "report_git_blobs": {
+        "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.md": "6932e1f9b6bd12c49ef6a98b388bf22a2f8468df"
+      },
+      "folder": "04_Research/UE-067",
+      "materials": {
+        "analysis": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.md"
+          ],
+          "note_ru": "Полный текст, доказательства, отрицательные результаты, ограничения."
+        },
+        "report": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.md"
+          ],
+          "note_ru": "Внутренняя проверка конечных моделей; не внешнее рецензирование."
+        },
+        "methods": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.md",
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.zip"
+          ],
+          "note_ru": "Переборы, проекции, графы и альтернативная проверка."
+        },
+        "evidence": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.zip",
+            "04_Research/UE-067/UE-067_Internal_Review_v1.1.md"
+          ],
+          "note_ru": "Расчётные свидетельства в заданных моделях, не эмпирическое доказательство универсальной онтологии."
+        },
+        "code": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.zip"
+          ],
+          "note_ru": "12 исходных испытательных программ, запускатор и отдельная независимая реализация."
+        },
+        "inputs": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.zip",
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.md"
+          ],
+          "note_ru": "Конечные конфигурации генерируются кодом; первоисточники и условия указаны в отчёте."
+        },
+        "results": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.md",
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.zip"
+          ],
+          "note_ru": "Подтверждены вычисления, отрицательные результаты и ограничения."
+        },
+        "revisions": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Internal_Review_v1.1.md",
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.zip"
+          ],
+          "note_ru": "v1.0 сохранена побайтно внутри ZIP; v1.1 уточняет выводы и источники."
+        },
+        "reproduction": {
+          "status": "present",
+          "paths": [
+            "04_Research/UE-067/UE-067_Mathematical_Models_v1.1.zip",
+            "04_Research/UE-067/UE-067_Internal_Review_v1.1.md"
+          ],
+          "note_ru": "Полный повтор 12/12 PASS; альтернативная проверка 127930 графов и двух разбиений."
+        }
+      }
     }
   ]
 }
